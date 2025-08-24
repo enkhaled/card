@@ -1,0 +1,36 @@
+
+*body{
+    margin: 2px auto;
+    background-color: azure;
+}
+
+.card{
+    background-color: rgb(187, 228, 199);
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    padding: 15px;
+    border-radius: 15px;
+    width: 450px;
+    box-shadow: 0 2px ;
+   border: 1px black solid;
+    height: 150px;
+}
+.card img{
+    border-radius: 50%;
+    width: 150px;
+    object-fit: cover;
+}
+.card-inf{
+    text-align: center;
+    line-height: 0;
+}
+h2{
+    margin: 040px;
+    font-size: 20px;
+    color: brown;
+}
+p{
+    margin: 0px;
+    font-size:18px ;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
